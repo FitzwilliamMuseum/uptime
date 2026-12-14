@@ -1,7 +1,7 @@
 url: https://museums.cam.ac.uk
-status: up
-code: 200
-responseTime: 2055
-lastUpdated: 2026-12-13T09:56:32.884Z
+status: down
+code: 503
+responseTime: 764
+lastUpdated: 2026-12-14T01:26:13.124Z
 startTime: 2021-02-02T00:13:46.000Z
 generator: Upptime <https://github.com/upptime/upptime>
