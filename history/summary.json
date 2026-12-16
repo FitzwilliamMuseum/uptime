@@ -13,8 +13,8 @@
     "time": 3145,
     "timeDay": 1162,
     "timeWeek": 956,
-    "timeMonth": 1077,
-    "timeYear": 2564,
+    "timeMonth": 1079,
+    "timeYear": 2567,
     "dailyMinutesDown": {
       "2025-12-22": 5,
       "2025-12-24": 18,
@@ -113,16 +113,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/data.fitzmuseum.cam.ac.uk.ico",
     "slug": "collection",
     "status": "down",
-    "uptime": "97.12%",
+    "uptime": "97.10%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "83.44%",
+    "uptimeYear": "83.29%",
     "time": 3530,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
-    "timeYear": 2895,
+    "timeYear": 2899,
     "dailyMinutesDown": {
       "2025-12-22": 4,
       "2025-12-30": 11,
@@ -163,7 +163,8 @@
       "2026-09-24": 122,
       "2026-10-21": 319,
       "2026-10-20": 121,
-      "2026-12-15": 1043,
+      "2026-12-16": 360,
+      "2026-12-15": 1440,
       "2026-12-14": 1440,
       "2026-12-13": 1440,
       "2026-12-12": 1440,
@@ -226,7 +227,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/human-touch.fitzmuseum.cam.ac.uk.ico",
     "slug": "human-touch",
     "status": "down",
-    "uptime": "77.17%",
+    "uptime": "77.15%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -237,7 +238,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-15": 1043,
+      "2026-12-16": 360,
+      "2026-12-15": 1440,
       "2026-12-14": 1440,
       "2026-12-13": 1440,
       "2026-12-12": 1440,
@@ -600,8 +602,7 @@
       "2025-12-20": 1440,
       "2025-12-19": 1440,
       "2025-12-18": 1440,
-      "2025-12-17": 1440,
-      "2025-12-16": 1440
+      "2025-12-17": 1440
     }
   },
   {
@@ -618,7 +619,7 @@
     "time": 419,
     "timeDay": 399,
     "timeWeek": 336,
-    "timeMonth": 342,
+    "timeMonth": 346,
     "timeYear": 421,
     "dailyMinutesDown": {}
   },
@@ -628,7 +629,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/winsorandnewton.fitzmuseum.cam.ac.uk.ico",
     "slug": "winsor-and-newton",
     "status": "down",
-    "uptime": "65.08%",
+    "uptime": "65.06%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -639,7 +640,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-15": 1044,
+      "2026-12-16": 360,
+      "2026-12-15": 1440,
       "2026-12-14": 1440,
       "2026-12-13": 1440,
       "2026-12-12": 1440,
@@ -1002,8 +1004,7 @@
       "2025-12-20": 1440,
       "2025-12-19": 1440,
       "2025-12-18": 1440,
-      "2025-12-17": 1440,
-      "2025-12-16": 1440
+      "2025-12-17": 1440
     }
   },
   {
@@ -1020,8 +1021,8 @@
     "time": 454,
     "timeDay": 430,
     "timeWeek": 366,
-    "timeMonth": 593,
-    "timeYear": 523,
+    "timeMonth": 603,
+    "timeYear": 524,
     "dailyMinutesDown": {
       "2026-01-28": 112
     }
@@ -1040,8 +1041,8 @@
     "time": 407,
     "timeDay": 646,
     "timeWeek": 420,
-    "timeMonth": 534,
-    "timeYear": 412,
+    "timeMonth": 542,
+    "timeYear": 413,
     "dailyMinutesDown": {
       "2026-01-28": 67
     }
@@ -1060,7 +1061,7 @@
     "time": 381,
     "timeDay": 434,
     "timeWeek": 331,
-    "timeMonth": 358,
+    "timeMonth": 354,
     "timeYear": 433,
     "dailyMinutesDown": {
       "2026-01-28": 50,
@@ -1081,7 +1082,7 @@
     "time": 385,
     "timeDay": 546,
     "timeWeek": 380,
-    "timeMonth": 438,
+    "timeMonth": 439,
     "timeYear": 386,
     "dailyMinutesDown": {
       "2026-01-28": 58
@@ -1101,8 +1102,8 @@
     "time": 916,
     "timeDay": 244,
     "timeWeek": 681,
-    "timeMonth": 698,
-    "timeYear": 813,
+    "timeMonth": 692,
+    "timeYear": 805,
     "dailyMinutesDown": {
       "2025-12-30": 13,
       "2026-02-19": 41
@@ -1113,16 +1114,16 @@
     "url": "https://museums.cam.ac.uk",
     "icon": "https://icons.duckduckgo.com/ip3/museums.cam.ac.uk.ico",
     "slug": "ucm",
-    "status": "up",
+    "status": "down",
     "uptime": "97.23%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "75.56%",
-    "uptimeMonth": "61.41%",
+    "uptimeDay": "99.94%",
+    "uptimeWeek": "75.55%",
+    "uptimeMonth": "63.14%",
     "uptimeYear": "88.48%",
-    "time": 894,
-    "timeDay": 2238,
-    "timeWeek": 1296,
-    "timeMonth": 1146,
+    "time": 895,
+    "timeDay": 1530,
+    "timeWeek": 1257,
+    "timeMonth": 1153,
     "timeYear": 982,
     "dailyMinutesDown": {
       "2025-12-31": 54,
@@ -1187,7 +1188,8 @@
       "2026-12-09": 365,
       "2026-12-12": 402,
       "2026-12-11": 723,
-      "2026-12-14": 540
+      "2026-12-14": 540,
+      "2026-12-16": 1
     }
   },
   {
@@ -1204,10 +1206,9 @@
     "time": 1236,
     "timeDay": 1230,
     "timeWeek": 1320,
-    "timeMonth": 1223,
+    "timeMonth": 1229,
     "timeYear": 1217,
     "dailyMinutesDown": {
-      "2025-12-16": 178,
       "2025-12-17": 601,
       "2025-12-24": 568,
       "2026-01-01": 30,
@@ -1246,8 +1247,8 @@
     "time": 982,
     "timeDay": 1499,
     "timeWeek": 1249,
-    "timeMonth": 1217,
-    "timeYear": 1073,
+    "timeMonth": 1220,
+    "timeYear": 1072,
     "dailyMinutesDown": {
       "2025-12-20": 4,
       "2025-12-24": 6,
@@ -1298,7 +1299,7 @@
     "time": 745,
     "timeDay": 1089,
     "timeWeek": 1192,
-    "timeMonth": 887,
+    "timeMonth": 890,
     "timeYear": 774,
     "dailyMinutesDown": {
       "2026-06-03": 52,
@@ -1321,7 +1322,7 @@
     "timeDay": 653,
     "timeWeek": 373,
     "timeMonth": 285,
-    "timeYear": 362,
+    "timeYear": 363,
     "dailyMinutesDown": {
       "2026-01-28": 57
     }
@@ -1340,8 +1341,8 @@
     "time": 369,
     "timeDay": 535,
     "timeWeek": 349,
-    "timeMonth": 308,
-    "timeYear": 388,
+    "timeMonth": 307,
+    "timeYear": 389,
     "dailyMinutesDown": {
       "2026-01-28": 45
     }
@@ -1360,8 +1361,8 @@
     "time": 437,
     "timeDay": 626,
     "timeWeek": 420,
-    "timeMonth": 318,
-    "timeYear": 472,
+    "timeMonth": 319,
+    "timeYear": 473,
     "dailyMinutesDown": {
       "2026-01-28": 158,
       "2026-07-18": 44
@@ -1373,7 +1374,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/amor.fitz.ms.ico",
     "slug": "a-museum-of-relationships",
     "status": "down",
-    "uptime": "69.84%",
+    "uptime": "69.81%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -1382,9 +1383,10 @@
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
-    "timeYear": 3395,
+    "timeYear": 3394,
     "dailyMinutesDown": {
-      "2026-12-15": 1044,
+      "2026-12-16": 361,
+      "2026-12-15": 1440,
       "2026-12-14": 1440,
       "2026-12-13": 1440,
       "2026-12-12": 1440,
@@ -1747,8 +1749,7 @@
       "2025-12-20": 1440,
       "2025-12-19": 1440,
       "2025-12-18": 1440,
-      "2025-12-17": 1440,
-      "2025-12-16": 1440
+      "2025-12-17": 1440
     }
   },
   {
@@ -1765,7 +1766,7 @@
     "time": 662,
     "timeDay": 983,
     "timeWeek": 896,
-    "timeMonth": 784,
+    "timeMonth": 801,
     "timeYear": 690,
     "dailyMinutesDown": {
       "2026-06-03": 43,
@@ -1800,8 +1801,8 @@
     "time": 349,
     "timeDay": 563,
     "timeWeek": 340,
-    "timeMonth": 408,
-    "timeYear": 363,
+    "timeMonth": 416,
+    "timeYear": 364,
     "dailyMinutesDown": {
       "2026-01-28": 54
     }
@@ -1820,7 +1821,7 @@
     "time": 338,
     "timeDay": 347,
     "timeWeek": 384,
-    "timeMonth": 337,
+    "timeMonth": 343,
     "timeYear": 381,
     "dailyMinutesDown": {
       "2026-01-28": 39
